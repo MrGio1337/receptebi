@@ -1,0 +1,5 @@
+1. git checkout -b axali gverdi | unda iyos axali-gverdi
+2. git add | aklia wertili add-is shemdeg
+3. git comit -m "davamate kontaqti" | unda iyos commit da ara comit
+4. git push | unda iyos git push -u origin axali-gverdi
+5. git merge axali-gverdi | ar imushavebs radgan pirvel lineshi arasworad aris dawerili
